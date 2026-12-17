@@ -1,4 +1,4 @@
-import{N as Gs}from"./index-CT23psTB.js";/*!
+import{f as Gs}from"./index-CAUbwE0Y.js";/*!
  * Copyright (c) 2026-present, Vanilagy and contributors
  *
  * This Source Code Form is subject to the terms of the Mozilla Public
